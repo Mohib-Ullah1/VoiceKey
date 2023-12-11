@@ -1,0 +1,12 @@
+librosa
+numpy
+scipy
+scikit-learn
+soundfile
+fastapi
+uvicorn
+python-multipart
+matplotlib
+pytest
+httpx
+webrtcvad

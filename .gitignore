@@ -1,0 +1,25 @@
+# Python byte-compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Data and Confidential Audio Models
+data/models/*.pkl
+data/raw/*.wav
+test_audio/
+real_test_audio/
+temp_*.wav
+*.wav
+
+# OS Files
+.DS_Store
+Thumbs.db

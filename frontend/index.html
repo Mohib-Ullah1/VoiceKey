@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoiceKey | Biometric Identity</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="background-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+    </div>
+    
+    <main class="container">
+        <header>
+            <h1 class="gradient-text">VoiceKey</h1>
+            <p>Enterprise Speaker Biometrics Engine</p>
+        </header>
+
+        <div class="dashboard">
+            <!-- Enrollment Card -->
+            <section class="glass-card">
+                <h2>Register Identity</h2>
+                <div class="form-group">
+                    <label for="enroll-id">Identity Name / ID</label>
+                    <input type="text" id="enroll-id" placeholder="e.g., John Doe">
+                </div>
+                <div class="upload-zone" id="enroll-drop">
+                    <input type="file" id="enroll-file" accept="audio/wav" hidden>
+                    <p>Click or Drag .WAV file here</p>
+                    <span class="file-name" id="enroll-filename"></span>
+                </div>
+                <button id="enroll-btn" class="primary-btn">Compute Enrolment</button>
+                <div id="enroll-status" class="status-msg"></div>
+            </section>
+
+            <!-- Verification Card -->
+            <section class="glass-card">
+                <h2>Authenticate</h2>
+                <div class="form-group">
+                    <label for="verify-id">Claimed Identity</label>
+                    <input type="text" id="verify-id" placeholder="e.g., John Doe">
+                </div>
+                <div class="upload-zone" id="verify-drop">
+                    <input type="file" id="verify-file" accept="audio/wav" hidden>
+                    <p>Click or Drag .WAV file here</p>
+                    <span class="file-name" id="verify-filename"></span>
+                </div>
+                <button id="verify-btn" class="accent-btn">Verify Voice</button>
+                <div id="verify-status" class="status-msg"></div>
+            </section>
+        </div>
+        
+        <div id="results-modal" class="modal hidden">
+            <div class="modal-content glass-card">
+                <h2 id="modal-title">Verification Result</h2>
+                <div class="score-display">
+                    <div class="circular-progress">
+                        <span id="score-value">--</span>
+                    </div>
+                </div>
+                <p id="modal-desc"></p>
+                <button id="close-modal" class="primary-btn">Close</button>
+            </div>
+        </div>
+    </main>
+    <script src="/static/script.js"></script>
+</body>
+</html>
